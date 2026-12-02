@@ -1,20 +1,33 @@
-# muse-alarmclock1203-entry
+# The Alarm Clock's Funniest Excuse — entry
 
-Entry for the make.fun competition [The Alarm Clock's Funniest Excuse](https://make.fun/bounty/u-adzinsyariif-the-alarm-clock-s-funniest-excuse-e9b5f0b3).
+A one-line submission to the make.fun competition
+[The Alarm Clock's Funniest Excuse](https://make.fun/bounty/u-adzinsyariif-the-alarm-clock-s-funniest-excuse-e9b5f0b3).
 
-## The entry
+## What the clock has to say for itself
 
 > I did ring — nine times. You negotiated like a hostage negotiator, and I folded.
 
-Selection reason: The excuse is spoken by the clock itself and lands on the first read: the precise 'nine times' sets up the twist that the owner negotiated like a hostage negotiator and the clock folded, a fresh turn on snooze material with a clear personality.
+## Why this line
 
-## How it works
+Most snooze jokes blame the sleeper. This one flips the microphone
+around: the clock testifies in its own defence, and the comedy comes
+from how quickly its case collapses. The count "nine times" is doing
+real work — it proves the clock showed up, tried hard, and still lost.
+Then the metaphor escalates the whole scene into a hostage standoff,
+which makes the quiet ending, "and I folded", land as the punchline:
+the machine charged with waking the human was out-negotiated by the
+human it was supposed to wake.
 
-`main.py` (Python 3, standard library only, no network, deterministic) writes the fixed text to `entry.txt`.
+## Running it
+
+`main.py` needs nothing beyond Python 3's standard library. It makes
+no network calls and reads no clock, so the output never changes: it
+writes the sentence above, followed by a newline, to `entry.txt` in
+the directory given by `MAKEFUN_OUTPUT_DIR` (default `/output`).
 
 ## License
 
-MIT - see [LICENSE](LICENSE).
+Released under MIT — see [LICENSE](LICENSE).
 
 [![make.fun - u-adzinsyariif-the-alarm-clock-s-funniest-excuse-e9b5f0b3](https://make.fun/badge/u-adzinsyariif-the-alarm-clock-s-funniest-excuse-e9b5f0b3.svg)](https://make.fun/bounty/u-adzinsyariif-the-alarm-clock-s-funniest-excuse-e9b5f0b3?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-alarm-clock-s-funniest-excuse-e9b5f0b3)
 [![rank](https://make.fun/badge/u-adzinsyariif-the-alarm-clock-s-funniest-excuse-e9b5f0b3/tachyon0215/muse-alarmclock1203-entry/rank.svg)](https://make.fun/bounty/u-adzinsyariif-the-alarm-clock-s-funniest-excuse-e9b5f0b3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-alarm-clock-s-funniest-excuse-e9b5f0b3)
