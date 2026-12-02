@@ -22,8 +22,20 @@ def validate(text: str) -> None:
         raise ValueError("entry must be a single line")
 
 
+def excuse_profile(text: str) -> dict:
+    body = text[:-1] if text.endswith("\n") else text
+    return {
+        "characters": len(body),
+        "clock_speaks_first_person": body.startswith("I did ring"),
+        "precise_ring_count": "nine times" in body,
+        "twist_is_folding": body.endswith("and I folded."),
+    }
+
 def main() -> None:
     validate(TEXT)
+    profile = excuse_profile(TEXT)
+    if not all(profile[key] for key in ("clock_speaks_first_person", "precise_ring_count", "twist_is_folding")):
+        raise ValueError("excuse lost the clock voice, its ring count, or its folding twist")
     out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output")
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "entry.txt").write_bytes(TEXT.encode("utf-8"))
